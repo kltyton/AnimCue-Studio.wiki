@@ -14,3 +14,7 @@
 4. **[镜头轨道与事件标记](Camera-and-Events-zh)** — 场景镜头 K 帧、随时预览镜头视角与 `timeline` 事件标记。
 5. **[导出格式与坐标约定](Export-Format-zh)** — 导出的 `kltyton:interactions` 结构、校验规则与双向导入对称性。
 6. **[常见问题排查](Troubleshooting-zh)** — 常见报错原因与对应处理办法。
+
+## 推荐搭配插件
+- **[PAL Bend Player Tools](https://github.com/kltyton/Pal-bend-player-tools)**（`0.4.2+`）— 标准 PAL 与龙核可弯曲玩家骨骼。
+- **[ParticleCue Studio](https://github.com/kltyton/ParticleCue-Studio)** — 支持 LumenFX / Photon / Snowstorm / KBR 3D、KilaGraph 节点着色器与合拍多角色定位点粒子预览。

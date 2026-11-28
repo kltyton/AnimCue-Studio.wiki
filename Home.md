@@ -14,3 +14,7 @@ Welcome to the **AnimCue Studio** documentation. AnimCue Studio lets you animate
 4. **[Camera & Event Markers](Camera-and-Events)** — Animating the scene camera, `Look Through Camera` preview, and adding `timeline` event markers.
 5. **[Export Format & Coordinates](Export-Format)** — JSON layout (`kltyton:interactions`), coordinate symmetry, and round-trip import behavior.
 6. **[Troubleshooting](Troubleshooting)** — Common pitfalls and quick fixes.
+
+## Companion Plugins
+- **[PAL Bend Player Tools](https://github.com/kltyton/Pal-bend-player-tools)** (`0.4.2+`) — Bendable Standard PAL & DragonCore player rigs.
+- **[ParticleCue Studio](https://github.com/kltyton/ParticleCue-Studio)** — Multi-format VFX authoring (LumenFX, Photon, Snowstorm, KBR 3D), KilaGraph shaders, and multi-actor locator particle preview.
