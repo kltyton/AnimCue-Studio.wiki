@@ -4,6 +4,8 @@
 
 ## Scene Camera
 
+![Scene Camera and Timeline Tracks](https://raw.githubusercontent.com/kltyton/AnimCue-Studio/main/docs/images/camera-timeline.png)
+
 Click **Add Camera** in the AnimCue panel (or `Tools → AnimCue → Add Camera`) to create a non-exported `animcue_camera` group.
 
 - The visual camera guide mesh is positioned behind `z = 0`, so previewing through the camera origin is never obstructed by the guide cubes.

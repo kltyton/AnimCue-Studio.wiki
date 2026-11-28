@@ -4,6 +4,8 @@
 
 Welcome to the **AnimCue Studio** documentation. AnimCue Studio lets you animate a primary subject, multiple actors, a scene camera, and timeline events together inside Blockbench (`5.0.0+`, Desktop & Web), then export a single `.animation.json` ready for the [AnimCue](https://github.com/kltyton/AnimCue) Minecraft runtime.
 
+![AnimCue Studio Multi-Actor Scene](https://raw.githubusercontent.com/kltyton/AnimCue-Studio/main/docs/images/overview-scene.png)
+
 ## Guide Index
 
 1. **[Getting Started](Getting-Started)** — Installation, UI overview, and creating your first multi-actor scene.

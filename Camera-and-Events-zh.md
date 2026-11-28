@@ -4,6 +4,8 @@
 
 ## 场景镜头
 
+![场景镜头与时间轴轨道](https://raw.githubusercontent.com/kltyton/AnimCue-Studio/main/docs/images/camera-timeline.png)
+
 在合拍面板点击 **添加镜头**（或菜单 `工具 → 合拍 (AnimCue) → 添加镜头`）会创建一个不参与模型导出的 `animcue_camera` 组。
 
 - 镜头的示意方块全部放置在 `z = 0` 后方，预览镜头视角时不会遮挡视口画面。

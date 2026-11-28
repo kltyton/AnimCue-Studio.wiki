@@ -4,6 +4,8 @@
 
 欢迎查阅 **AnimCue Studio（合拍创作插件）** 使用文档。本插件让你可以在 Blockbench（`5.0.0+`，桌面版与网页版）同一条时间轴里，把主体模型、多个参与角色、镜头与时间轴事件放一起编排，再导出成一份可直接交给 [AnimCue](https://github.com/kltyton/AnimCue) 运行端播放的 `.animation.json`。
 
+![AnimCue Studio 多角色合拍场景](https://raw.githubusercontent.com/kltyton/AnimCue-Studio/main/docs/images/overview-scene.png)
+
 ## 目录
 
 1. **[快速上手](Getting-Started-zh)** — 安装方式、界面功能说明与 5 步做出第一条合拍动画。
